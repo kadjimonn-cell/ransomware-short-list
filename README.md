@@ -13,6 +13,7 @@ Keywords: ransomware, CISA KEV, EPSS, AI cyber defense, vulnerability prioritiza
 ## Findings
 - 364 known ransomware flaws of 1,826 exploited flaws, 19.9 percent.
 - Median EPSS 0.869 versus 0.449.
+- EPSS 0.5 or higher: 69.8 percent of the known ransomware group versus 47.5 percent of the rest.
 - Microsoft 118, 32.4 percent. Top ten vendors 215, 59.1 percent.
 - Old flaws 145, 39.8 percent. 2026 additions 342.
 
