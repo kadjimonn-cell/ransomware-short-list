@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this work as below."
+title: "The Ransomware Short List: What 1,826 Exploited Flaws Warn Every Leader on Earth"
+type: dataset
+authors:
+  - family-names: "Kouatonou"
+    given-names: "Adjimon"
+    affiliation: "Mercy University"
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+date-released: "2026-12-12"
+doi: "10.5281/zenodo.25148186"
+url: "https://doi.org/10.5281/zenodo.25148186"
+repository-code: "https://github.com/kadjimonn-cell/ransomware-short-list"
+license: "CC-BY-4.0"
+keywords:
+  - ransomware
+  - CISA KEV
+  - EPSS
+  - AI cyber defense
+  - vulnerability prioritization
+  - global cybersecurity
+  - data protection
